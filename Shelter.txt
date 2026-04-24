@@ -1,0 +1,2 @@
+12234||Feast Relief Shelter||Pune City||500||600||1600||800||100
+123456||Sunshine shelter||PCMC||900||1100||1100||1800||0
